@@ -1,0 +1,19 @@
+# Android / Gradle
+build/
+.gradle/
+.idea/
+.kotlin/
+local.properties
+*.apk
+*.iml
+captures/
+
+# ML (datasets and big checkpoints are not stored here)
+ml/dataset/
+ml/datasets/
+ml/yolo_env/
+ml/models/*.keras
+ml/reports/sample_images.png
+ml/reports/image_metadata.csv
+__pycache__/
+*.pyc
