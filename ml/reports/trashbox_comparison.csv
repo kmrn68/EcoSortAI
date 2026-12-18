@@ -1,0 +1,3 @@
+set,old_accuracy,new_accuracy
+"TrashNet test (clean, old data)",0.8553,0.8605
+TrashBox hold-out (new data),0.57,0.82

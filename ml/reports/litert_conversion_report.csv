@@ -1,0 +1,3 @@
+model,size_mb,max_abs_difference
+ecosort_float32.tflite,8.519203186035156,2.0675361156463623e-07
+ecosort_float16.tflite,4.337352752685547,0.0019086003303527832
